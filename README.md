@@ -11,6 +11,13 @@ This repository contains the dataset and source code associated with the paper:
 DormGuardNet is a lightweight deep learning model designed to detect prohibited items in student dormitories. It is implemented within the YOLO framework and achieves state-of-the-art performance in this domain. The dataset used in the paper is specially curated for this task and is provided here for research purposes.
 
 ## Getting Started
+## 📥 Dataset Download
+
+The complete dataset is available on Google Drive.
+
+[**Download Dataset**](https://drive.google.com/drive/folders/1xllicdyPu8ruGJBONg6xv2vDgQuEuqBD?usp=sharing)
+
+Please click the link above to access and download the dataset.
 
 ### Prerequisites
 
